@@ -103,7 +103,7 @@ jobs:
               SLUG=$(basename "$file" .md)
               
               # Формируем URL
-              BASE_URL="https://ch12ms.online"
+              BASE_URL="https://ch12ms.ai09t.tech"
               POST_URL="${BASE_URL}/posts/${SLUG}/"
               
               # Извлекаем контент после frontmatter

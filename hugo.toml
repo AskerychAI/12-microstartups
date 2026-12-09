@@ -1,4 +1,4 @@
-baseURL = 'https://ch12ms.online/'
+baseURL = 'https://ch12ms.ai09t.tech/'
 publishDir = 'docs'
 languageCode = 'ru'
 title = '12 microstartups'
